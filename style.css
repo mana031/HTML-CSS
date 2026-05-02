@@ -1,0 +1,315 @@
+
+
+body {
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0;
+    font-family: "游ゴシック", "YuGothic", "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", "Meiryo", "MS Pゴシック", "MS PGothic";
+
+}
+
+header {
+
+    height: 70px;
+   
+}
+
+.header-commn {
+     width: 100%;
+    background-color: #FFFFFF;
+    box-shadow: 0px 15px 20px 0px rgba(0,0,0,0.05);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 36px 0 36px;
+    max-width: 100%;
+    position: relative;
+}
+
+.header-logo {
+    align-self: center;
+    
+}
+
+.header-logo-img {
+    display: block;
+    height: 20px;
+}
+
+ul {
+    list-style: none;
+}
+
+.header-nav {
+    display: flex;
+}
+
+.header-nav-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.header-list-item {
+    
+    margin-right: 45px;
+}
+
+.header-list-item:last-child {
+    margin-right: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.header-list-link {
+    font-size: 12px;
+}
+
+
+.header-list-link:first-child {
+    font-family: "Lato", sans-serif;
+}
+
+.header-list-item span {
+    display: block;
+    font-weight: 700px;
+    text-align: center;
+}
+
+.header-list-item span:last-child {
+    font-size: 10px;
+}
+
+
+.header-list-button {
+    display: flex;
+    color: #fff;
+    background-color: #F79214;
+    border-radius: 30px;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    font-size: 12px;
+    height: 40px;
+    font-weight: 700;
+}
+
+.hamberger {
+    display: block;
+    position: relative;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+.line{
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: #A2A2A4;
+    border-radius: 2px;
+}
+
+section {
+    display:block;
+   
+}
+
+.firstview {
+    position: relative;
+    height: 739px;
+     width: 100%;
+}
+
+
+.firstview-image {
+    position: absolute;
+    z-index: -1;
+}
+.firstview-left {
+    top: -70px;
+}
+.firstview-right {
+    right: 0;
+    bottom: 70px
+}
+
+.firstview-ellipse{
+    top: 84px;
+    left: -70px;
+}
+
+.firstview-main {
+    top: -70px;
+    right: 0;
+    width: 775px;
+}
+
+
+.firstview-container {
+    max-width: 1040px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    padding-top: 219px;
+}
+
+.firstview-contents {
+    position: relative;
+    width: fit-content;
+    font-size: 12px;
+    line-height: 16px;
+
+    
+}
+
+.firstview-title {
+    font-family: "Lato", sans-serif;
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 63px;
+    margin-top: 0;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.firstview-buttun {
+    align-items: center;
+    color: #fff;
+    background-color: #F79214;
+    border-radius: 38px;
+    display: flex;
+    font-size: 16px;
+    font-weight: 700;
+    height: 64px;
+    justify-content: center;
+    margin-bottom: 16px;
+    width: 100%;
+}
+
+.firstview-no1 {
+    position: absolute;
+    top: -105px;
+    right: -150px;
+}
+
+.header-list-item:hover {
+    opacity: 0.8;
+
+}
+
+.firstview-buttun:hover {
+    opacity: 0.8;
+}
+
+@media screen and (max-width: 414px) {
+    
+    * {
+        box-sizing: border-box;
+    }
+
+    .header-commn {
+        display: block;
+        height: 48px;
+        align-items: center;
+    
+    }
+
+    .header-container {
+        height: 48px;
+        align-items: center;
+        margin: 0 16px;
+    }
+
+    .header-logo-img {
+        display: none;
+    }
+
+    .header-logo-sp {
+        display: block;
+        height: 16px;
+    }
+
+    .humberger {
+        width: 18px;
+        height: 12px;
+        position: relative;
+    }
+
+    .line {
+        display: block;
+        width: 100%;
+        height: 2px;
+        position: absolute;
+        left: 0;
+        background-color: #A2A2A4;
+        border-radius: 10px;
+    }
+
+    .line:first-child {
+        top: 0;
+    }
+
+    .line:nth-child(2) {
+        top: 50%;
+    }
+
+    .line:last-child {
+        top: 100%;
+    }
+
+    .firstview-image {
+        display: none;
+
+    }
+
+    .firstview-img-sp {
+        width: 100%;
+    }
+
+
+    .header-nav-list {
+        display: none;
+    }
+
+
+    .firstview-container {
+        padding: 0 16px 20px 16px;
+        max-width: 100%;
+    }
+
+    .firstview-no1 {
+        top: -20px;
+        right: 1px;
+        width: 102px;
+        display: block;
+
+    }
+
+    .firstview-title {
+        font-size: 22px;
+        line-height: 36px;
+        width: fit-content;
+    }
+
+}
+
+@media screen and (min-width:1020px) {
+    .header-logo-sp {
+        display: none;
+
+    }
+
+    .firstview-img-sp {
+        display: none;
+
+    }
+    
+}
