@@ -1,4 +1,6 @@
-
+* {
+    box-sizing: border-box;
+}
 
 body {
     color: #333;
@@ -135,6 +137,7 @@ section {
 }
 .firstview-left {
     top: -70px;
+    left: 0;
 }
 .firstview-right {
     right: 0;
@@ -209,17 +212,14 @@ section {
     opacity: 0.8;
 }
 
-@media screen and (max-width: 414px) {
-    
-    * {
-        box-sizing: border-box;
-    }
+@media screen and (max-width: 767px) {
 
     .header-commn {
         display: block;
         height: 48px;
         align-items: center;
-    
+        position: fixed;
+        z-index: 10;
     }
 
     .header-container {
@@ -287,21 +287,101 @@ section {
 
     .firstview-no1 {
         top: -20px;
-        right: 1px;
+        right: -110px;
+        height: 102px;
         width: 102px;
-        display: block;
-
     }
 
     .firstview-title {
         font-size: 22px;
         line-height: 36px;
         width: fit-content;
+        position: relative;
     }
 
 }
 
-@media screen and (min-width:1020px) {
+
+@media screen and (min-width: 768px)  and (max-width: 1080px) {
+
+    main {
+        padding-top: 60px;
+    }
+    
+    .header-commn {
+        display: block;
+        position: fixed;
+        z-index: 10;
+        align-items: center;
+    }
+
+    .header-container {
+        height: 70px;
+        display: flex;
+        align-items: center;
+        z-index: 10;
+    }
+
+    .header-logo-sp {
+        display: none;
+    }
+
+    .header-nav-list {
+        display: none;
+    }
+
+    .firstview-img-sp {
+        display: none;
+    }
+
+    .humberger {
+        width: 18px;
+        height: 12px;
+        position: relative;
+    }
+
+    .line {
+        display: block;
+        width: 100%;
+        height: 2px;
+        position: absolute;
+        left: 0;
+        background-color: #A2A2A4;
+        border-radius: 10px;
+    }
+
+    .line:first-child {
+        top: 0;
+    }
+
+    .line:nth-child(2) {
+        top: 50%;
+    }
+
+    .line:last-child {
+        top: 100%;
+    }
+
+    .firstview {
+        position: relative;
+        height: 735px;
+        
+    }
+
+    .firstview-container {
+        position: relative;
+        padding: 219px 36px 0 36px;
+    }
+
+
+    .firstview-image {
+        z-index: -3;
+    }
+    
+}
+
+
+@media screen and (min-width:1081px) {
     .header-logo-sp {
         display: none;
 
